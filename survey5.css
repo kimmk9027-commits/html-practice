@@ -1,0 +1,27 @@
+
+form{
+    background:pink;
+    border-style:none;
+    border-width:1px;
+    margin-left:10px;
+	margin-right:10px;
+	
+}
+
+h1 {
+	text-align : center;
+}
+.formspan {
+	font-family: gothic;
+	font-weight: bold;
+	color:blue;
+}
+
+header {
+	background-color: yellow;
+}
+
+footer {
+	height:80px;
+	background-color: rgb(221, 125, 176);
+}

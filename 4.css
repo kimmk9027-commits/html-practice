@@ -1,0 +1,8 @@
+body { background-color : aliceblue;}
+h1 { text-align : center; color : brown; }
+p {font-family:휴먼편지체,arial, "Times New Roman", Serif;}
+hr {height:1px; bachground-color: black;}
+ul {border : 1px dotted black;}
+a { text-decoration :none;}
+h2 {color:blue; text-shadow:3px 3px 5px rgba(0, 145, 255, 0.568);}
+footer {background-color:orange; border-radius:10px;}

@@ -1,0 +1,29 @@
+<!DOCTYPE html>
+<html>
+    <head>
+        <meta charset="utf-8">
+        <title>별 문자 출력하기</title>
+    </head>
+    <body>
+  <h2>별 문자 출력하기</h2>
+  <hr>
+</body>
+    <script>
+  function printStar(n) {
+    let m = parseInt(n);
+    if (isNaN(m)) {
+      alert("입력 오류입니다.");
+      return;
+    }
+    for (let i = 1; i <= m; i++) {
+      for (let j = 1; j <= i; j++) {
+        document.write("*");
+      }
+      document.write("<br>"); // 줄바꿈
+    }
+  }
+  let n = prompt("정수를 입력하세요", "");
+  printStar(n);
+</script>
+
+</html>
